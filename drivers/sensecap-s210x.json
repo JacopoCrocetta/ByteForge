@@ -1,0 +1,17 @@
+{
+  "payloadVariant": "SenseCAP S210x",
+  "fields": [
+    {
+      "name": "temp",
+      "format": "int16LE",
+      "positionToStartReading": 2,
+      "transformations": { "divider": 100, "precision": 1 }
+    },
+    {
+      "name": "hum",
+      "format": "uint16LE",
+      "positionToStartReading": 6,
+      "transformations": { "divider": 100, "precision": 0 }
+    }
+  ]
+}

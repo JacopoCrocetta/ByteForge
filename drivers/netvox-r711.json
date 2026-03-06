@@ -1,0 +1,26 @@
+{
+  "payloadVariant": "Netvox R711",
+  "fields": [
+    { "name": "version", "format": "uint8", "positionToStartReading": 0 },
+    { "name": "deviceType", "format": "uint8", "positionToStartReading": 1 },
+    { "name": "reportType", "format": "uint8", "positionToStartReading": 2 },
+    {
+      "name": "battery",
+      "format": "uint8",
+      "positionToStartReading": 3,
+      "transformations": { "divider": 10 }
+    },
+    {
+      "name": "temp",
+      "format": "int16BE",
+      "positionToStartReading": 4,
+      "transformations": { "divider": 100 }
+    },
+    {
+      "name": "hum",
+      "format": "uint16BE",
+      "positionToStartReading": 6,
+      "transformations": { "divider": 100 }
+    }
+  ]
+}

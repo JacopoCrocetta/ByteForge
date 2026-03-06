@@ -1,0 +1,17 @@
+{
+  "payloadVariant": "Milesight Common TLV",
+  "fields": [
+    {
+      "name": "temp",
+      "format": "int16LE",
+      "positionToStartReading": 2,
+      "transformations": { "divider": 10, "precision": 1 }
+    },
+    {
+      "name": "hum",
+      "format": "uint8",
+      "positionToStartReading": 6,
+      "transformations": { "divider": 2, "precision": 1 }
+    }
+  ]
+}

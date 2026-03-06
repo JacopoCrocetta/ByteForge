@@ -1,0 +1,13 @@
+{
+  "payloadVariant": "Elsys ERS",
+  "fields": [
+    {
+      "name": "temp",
+      "format": "int16BE",
+      "positionToStartReading": 1,
+      "transformations": { "divider": 10, "precision": 1 }
+    },
+    { "name": "hum", "format": "uint8", "positionToStartReading": 4 },
+    { "name": "lux", "format": "uint16BE", "positionToStartReading": 6 }
+  ]
+}

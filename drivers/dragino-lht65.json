@@ -1,0 +1,23 @@
+{
+  "payloadVariant": "Dragino LHT65",
+  "fields": [
+    {
+      "name": "batteryVoltage",
+      "format": "uint16BE",
+      "positionToStartReading": 0,
+      "transformations": { "bitwise": 16383, "divider": 1000, "precision": 3 }
+    },
+    {
+      "name": "temperature",
+      "format": "int16BE",
+      "positionToStartReading": 2,
+      "transformations": { "divider": 100, "precision": 2 }
+    },
+    {
+      "name": "humidity",
+      "format": "uint16BE",
+      "positionToStartReading": 4,
+      "transformations": { "divider": 10, "precision": 1 }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "payloadVariant": "Tektelic Smart Room",
+  "fields": [
+    { "name": "temp", "format": "int8", "positionToStartReading": 2 },
+    { "name": "hum", "format": "uint8", "positionToStartReading": 5 }
+  ]
+}
